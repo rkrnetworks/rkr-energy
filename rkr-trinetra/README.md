@@ -14,14 +14,24 @@ Machine-checked real-analysis (`ℝ`) proofs of 30 theorems organized in three n
 
 ## How to verify
 
-Run these commands from this folder:
+Needs Git and Lean 4 (install with elan: `curl https://elan.lean-lang.org/elan-init.sh -sSf | sh`).
 
 ```bash
-lake exe cache get
-lake build
-lake env lean MathBoundsSuite/AxiomAudit.lean
-lake exe lean4checker MathBoundsSuite
+git clone https://github.com/rkrnetworks/rkr-energy
+cd rkr-energy/rkr-trinetra
+lake exe cache get                          # download prebuilt Mathlib
+lake build                                  # compile and check all 30 proofs
+lake env lean MathBoundsSuite/AxiomAudit.lean   # axiom audit
+lake exe lean4checker MathBoundsSuite       # independent kernel replay
 ```
+
+Expected: build succeeds with 0 errors; the audit prints 30 lines, each depending only on `[propext, Classical.choice, Quot.sound]`; lean4checker exits 0.
+
+Time: about 1.5 minutes end to end on an 8-core, 16 GB machine (Mathlib download 62 s, build 13 s, axiom audit 13 s, lean4checker 9 s), after Lean is installed.
+
+## Collaborate
+
+Open to collaborate with Indian energy companies, startups and academia. Foreign partners with an MoU with an Indian university are welcome.
 
 ## License
 
