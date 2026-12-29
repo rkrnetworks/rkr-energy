@@ -31,7 +31,7 @@ Time: about 1.5 minutes end to end on an 8-core, 16 GB machine (Mathlib download
 
 ## Collaborate
 
-Open to collaborate with Indian energy companies, startups and academia. Foreign partners with an MoU with an Indian university are welcome.
+Open to collaborate with Indian energy companies, startups and academia. Foreign partners with an MoU with an Indian university are welcome. Indian startups get hands-on support from the RKR group, from verification to prototype. Founders, reach out at [aj@rkr-networks.com](mailto:aj@rkr-networks.com).
 
 ## License
 
