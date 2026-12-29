@@ -2,6 +2,8 @@
 
 World's first formal proofs of three modern architectures. Patent pending. Made in India.
 
+DOI: [10.5281/zenodo.25748024](https://doi.org/10.5281/zenodo.25748024)
+
 Named in tribute to Nikola Tesla, whose work inspired this research.
 
 Machine-checked real-analysis (`ℝ`) proofs of 30 theorems organized in three neutral modules:
