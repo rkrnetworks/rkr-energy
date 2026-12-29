@@ -1,0 +1,34 @@
+import MathBoundsSuite
+
+open MathBoundsSuite
+
+#print axioms suiteA_thm01_norm_gt_iff
+#print axioms suiteA_thm02_quot_lt
+#print axioms suiteA_thm03_scale_pos_iff
+#print axioms suiteA_thm04_norm_exists_unique
+#print axioms suiteA_thm05_compNorm_deriv_pos
+#print axioms suiteA_thm06_ratio_mono
+#print axioms suiteA_thm07_exp_crossover
+#print axioms suiteA_thm08_lorentz_deriv_neg
+#print axioms suiteA_thm09_lorentz_strictAnti
+#print axioms suiteA_thm10_discrete_invariant
+#print axioms suiteB_thm01_quad_ratio
+#print axioms suiteB_thm02_powSeries_mono
+#print axioms suiteB_thm03_pow_threshold_iff
+#print axioms suiteB_thm04_cubic_deriv
+#print axioms suiteB_thm05_cubic_neg_deriv_iff
+#print axioms suiteB_thm06_shifted_pos_deriv_iff
+#print axioms suiteB_thm07_shifted_bijective
+#print axioms suiteB_thm08_piecewise_sin_integral
+#print axioms suiteB_thm09_indexed_unique_pos
+#print axioms suiteB_thm10_seriesMargin_mono
+#print axioms suiteC_thm01_quad_le_iff
+#print axioms suiteC_thm02_sqrtInv_ratio
+#print axioms suiteC_thm03_ratio_gt_three_halves
+#print axioms suiteC_thm04_bilin_unique_max
+#print axioms suiteC_thm05_bilin_strictAnti_denom
+#print axioms suiteC_thm06_ratioOverCube_lt
+#print axioms suiteC_thm07_affine_upper_Icc
+#print axioms suiteC_thm08_affine_lower_gt
+#print axioms suiteC_thm09_band_iff_and_lb
+#print axioms suiteC_thm10_min_upper_iff
