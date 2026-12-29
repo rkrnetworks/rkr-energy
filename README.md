@@ -2,4 +2,4 @@
 
 This repository holds RKR Energy's open formal verification work.
 
-- [Ravipati–Nikola Tesla Trilogy — Lean 4 Formal Proofs](ravipati-nikola-tesla-trilogy/)
+- [RKR Trinetra — Lean 4 Formal Proofs](rkr-trinetra/)

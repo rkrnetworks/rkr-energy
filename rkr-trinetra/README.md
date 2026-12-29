@@ -1,4 +1,4 @@
-# Ravipati–Nikola Tesla Trilogy — Lean 4 Formal Proofs
+# RKR Trinetra — Lean 4 Formal Proofs
 
 World's first formal proofs of three modern architectures. Patent pending. Made in India.
 
